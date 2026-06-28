@@ -1,0 +1,6 @@
+{
+  "name": "RPA Monitor",
+  "description": "High-performance real-time enterprise RPA monitoring dashboard capable of handling thousands of streaming updates and virtualizing 100,000+ records with 60 FPS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
